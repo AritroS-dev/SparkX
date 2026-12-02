@@ -1,4 +1,4 @@
-#🌱 SparkX – Zero-Waste Campus Canteen App
+# 🌱 SparkX – Zero-Waste Campus Canteen App
 
 A smarter way to enjoy campus food while building a greener tomorrow.
 
@@ -22,7 +22,9 @@ SparkX is a modern campus canteen website concept designed to make food discover
 - JavaScript
 
 🌐 Live Website
+
 **NITMUCH**
+
 Explore the website here:
 
 "Visit NITMUCH" (https://nitmuch.netlify.app)
