@@ -23,11 +23,11 @@ SparkX is a modern campus canteen website concept designed to make food discover
 
 🌐 Live Website
 
-**NITMUCH**
+**NiTMUCH**
 
 Explore the website here:
 
-"Visit NITMUCH" (https://nitmuch.netlify.app)
+"Visit NiTMUCH" (https://nitmuch.netlify.app)
 
 🎯 Project Goal
 
